@@ -1,5 +1,4 @@
 import { useState } from "react";
-import Keyboard from "./keyboard";
 
 export default function SwapLetters({ content, setContent ,setHistory}) {
     const [fromChar, setFromChar] = useState("");

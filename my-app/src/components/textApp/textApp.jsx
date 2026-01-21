@@ -10,7 +10,7 @@ function TextApp() {
     const [color, setColor] = useState("#111111");
     const [size, setSize] = useState(20);
     const [currentDocId, setCurrentDocId] = useState(null);
-    const [fileName, setFileName] = useState(""); // שם קובץ LS
+    const [fileName, setFileName] = useState("");
 
     return (
         <div>

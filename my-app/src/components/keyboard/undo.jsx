@@ -1,5 +1,4 @@
 import React, { useState } from "react";
-import TextApp from "../textApp/textApp.jsx";
 
 function Undo({ history, setHistory, setContent }) {
     const handleUndo = () => {

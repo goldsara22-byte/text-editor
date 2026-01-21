@@ -1,6 +1,3 @@
-import TextApp from "../textApp/textApp";
-
-
 function TextArea({ content, font, color, size }) {
 
 
